@@ -1,3 +1,5 @@
+source .venv/bin/activate
+
 git status
 git add -A
 git commit -m "memo"
