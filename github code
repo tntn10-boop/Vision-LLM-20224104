@@ -4,3 +4,5 @@ git status
 git add -A
 git commit -m "memo"
 git push
+
+git pull --rebase --autostash

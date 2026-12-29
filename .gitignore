@@ -1,2 +1,8 @@
 src/*
 sample_code/*
+.venv
+*.tar
+*.tar.gz
+src/datasts
+.env
+
